@@ -1,0 +1,6 @@
+interface:
+  display_name: "Web Design Avoid"
+  short_description: "Avoid 20 overused website design and copy patterns"
+  default_prompt: "Use $web-design-avoid to plan or review this website and fix its checklist violations."
+policy:
+  allow_implicit_invocation: true
