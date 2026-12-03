@@ -19,3 +19,7 @@ npx skills add dirghayu101/web-design-avoid
 ## Scoring
 
 Each rule scores 0 (absent), 1 (appears once) or 2 (repeated or dominant). The pattern score is `100 × points / 40`; lower is better. The target is zero unresolved matches.
+
+## License
+
+[MIT](LICENSE)
